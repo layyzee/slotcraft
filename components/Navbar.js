@@ -71,7 +71,7 @@ export default function Navbar() {
                 <span className="font-extrabold text-slate-900 text-base tracking-tight">SlotCraft</span>
                 <span className="text-slate-300">|</span>
                 <span className="text-[11px] font-bold px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-200/80 hidden sm:inline-flex items-center gap-1">
-                  <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
+                  <span className="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
                   Zero-Cost SQLite
                 </span>
               </div>

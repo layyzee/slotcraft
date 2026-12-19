@@ -126,7 +126,7 @@ export default function BookPage() {
           <div className="flex items-start justify-between gap-4">
             <div>
               <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-teal-50 border border-teal-200 text-teal-800 text-[10px] font-bold uppercase tracking-wider mb-2">
-                <span className="w-1.5 h-1.5 rounded-full bg-teal-600 animate-pulse"></span>
+                <span className="w-1.5 h-1.5 rounded-full bg-teal-600"></span>
                 <span>Self-Service Mobile Booking</span>
               </div>
               <h1 className="text-xl sm:text-2xl font-black text-slate-900 tracking-tight">

@@ -146,7 +146,7 @@ export default function ClinicSettings() {
   if (loading) {
     return (
       <div className="min-h-screen bg-slate-50 flex items-center justify-center">
-        <div className="text-sm font-semibold text-slate-600 animate-pulse">Loading clinic settings...</div>
+        <div className="text-sm font-semibold text-slate-600">Loading clinic settings...</div>
       </div>
     );
   }
@@ -157,7 +157,7 @@ export default function ClinicSettings() {
 
       {/* Toast Alert */}
       {toastMessage && (
-        <div className="fixed bottom-6 right-6 z-50 bg-slate-900 text-white px-5 py-3 rounded-2xl shadow-xl flex items-center gap-3 text-sm font-medium animate-in fade-in slide-in-from-bottom-2">
+        <div className="fixed bottom-6 right-6 z-50 bg-slate-900 text-white px-5 py-3 rounded-2xl shadow-sm flex items-center gap-3 text-sm font-medium animate-in fade-in slide-in-from-bottom-2">
           <CheckCircle2 className="w-5 h-5 text-emerald-400 shrink-0" />
           <span>{toastMessage}</span>
         </div>

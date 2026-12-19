@@ -167,7 +167,7 @@ export default function DisplayPage() {
       <main className="flex-1 p-4 sm:p-8 grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-center max-w-[1600px] w-full mx-auto">
         {/* Left Column: Big "Now Serving" Board (7 cols) */}
         <div className="lg:col-span-7 w-full flex flex-col justify-center">
-          <div className="bg-slate-900 border-2 border-teal-500/50 rounded-3xl p-6 sm:p-10 shadow-2xl relative overflow-hidden text-center flex flex-col items-center justify-center min-h-[380px] sm:min-h-[460px]">
+          <div className="bg-slate-900 border-2 border-teal-500/50 rounded-3xl p-6 sm:p-10 shadow-sm relative overflow-hidden text-center flex flex-col items-center justify-center min-h-[380px] sm:min-h-[460px]">
             <div className="absolute top-0 right-0 bg-teal-600 text-slate-950 text-[11px] font-black uppercase tracking-widest px-5 sm:px-6 py-2 rounded-bl-2xl">
               Now In Consultation
             </div>
@@ -205,10 +205,10 @@ export default function DisplayPage() {
         {/* Right Column: "Next in Line" & QR Code (5 cols) */}
         <div className="lg:col-span-5 w-full flex flex-col justify-between space-y-6">
           {/* Waiting Board */}
-          <div className="bg-slate-900 border border-slate-800 rounded-3xl p-5 sm:p-6 shadow-xl flex flex-col justify-between">
+          <div className="bg-slate-900 border border-slate-800 rounded-3xl p-5 sm:p-6 shadow-sm flex flex-col justify-between">
             <div className="flex items-center justify-between pb-3 border-b border-slate-800 mb-4">
               <h3 className="text-sm sm:text-base font-bold text-white uppercase tracking-wider flex items-center gap-2">
-                <span className="w-2.5 h-2.5 rounded-full bg-amber-400 animate-pulse"></span>
+                <span className="w-2.5 h-2.5 rounded-full bg-amber-400"></span>
                 <span>Next in Line ({waiting.length} Waiting)</span>
               </h3>
               <span className="text-xs text-slate-400 font-semibold">Est. Wait</span>
@@ -264,7 +264,7 @@ export default function DisplayPage() {
           </div>
 
           {/* QR Code Board Card */}
-          <div className="bg-gradient-to-r from-teal-950/50 to-slate-900 border border-teal-800/40 rounded-3xl p-5 flex items-center justify-between gap-4">
+          <div className="bg-slate-900 border border-teal-800/40 rounded-3xl p-5 flex items-center justify-between gap-4">
             <div className="flex items-center gap-3.5">
               <div className="w-12 h-12 rounded-2xl bg-white p-1.5 flex items-center justify-center text-slate-950 shrink-0 shadow">
                 <QrCode className="w-9 h-9" />
@@ -290,7 +290,7 @@ export default function DisplayPage() {
           <span>Dombivli (E)</span>
         </div>
         <div className="flex items-center gap-2 text-[11px] text-slate-400">
-          <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+          <span className="w-2 h-2 rounded-full bg-emerald-500"></span>
           <span>Queue Synchronized</span>
         </div>
       </footer>
