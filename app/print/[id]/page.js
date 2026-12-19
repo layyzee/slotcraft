@@ -51,7 +51,7 @@ function PrintSlipContent() {
   if (loading) {
     return (
       <div className="min-h-screen bg-slate-100 flex items-center justify-center p-4">
-        <div className="text-sm font-semibold text-slate-600 animate-pulse">Generating receipt slip...</div>
+        <div className="text-sm font-semibold text-slate-600">Generating receipt slip...</div>
       </div>
     );
   }

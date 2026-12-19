@@ -80,7 +80,7 @@ export default function Home() {
         {/* Hero Section */}
         <section className="max-w-3xl space-y-5">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-teal-50 border border-teal-200 text-teal-800 text-xs font-bold">
-            <span className="w-2 h-2 rounded-full bg-teal-600 animate-pulse"></span>
+            <span className="w-2 h-2 rounded-full bg-teal-600"></span>
             <span>Tailored for Dombivli, Kalyan & Suburban MMR Private Clinics</span>
           </div>
 
@@ -115,7 +115,7 @@ export default function Home() {
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b border-slate-100">
             <div>
               <div className="flex items-center gap-2">
-                <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                <span className="w-2 h-2 rounded-full bg-emerald-500"></span>
                 <span className="text-xs uppercase font-extrabold tracking-wider text-emerald-800">
                   Interactive Live Queue Simulator
                 </span>

@@ -597,7 +597,7 @@ export default function DoctorPortal() {
       {/* Official Prescription Print Modal */}
       {showRxModal && rxPatient && (
         <div className="fixed inset-0 z-50 bg-slate-950/50 backdrop-blur-sm flex items-center justify-center p-4">
-          <div className="bg-white border border-slate-300 rounded-3xl max-w-lg w-full p-6 shadow-2xl space-y-4">
+          <div className="bg-white border border-slate-300 rounded-3xl max-w-lg w-full p-6 shadow-sm space-y-4">
             <div className="flex items-center justify-between pb-3 border-b border-slate-200">
               <h3 className="font-bold text-slate-900 text-sm">Print Prescription Letterhead</h3>
               <button
