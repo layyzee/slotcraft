@@ -1,9 +1,10 @@
 # 🏥 SlotCraft — Smart Clinic Queue & Appointment SaaS
 
+
+**Live:** https://slotcraft-eight.vercel.app
 > **Zero-Waiting-Room digital queue system tailored for private clinics in suburban Mumbai (Dombivli, Kalyan & MMR).**  
 > Built with 100% zero-cost local-first architecture (Next.js 16 App Router + native `node:sqlite` + Web Audio API).
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-teal.svg)](https://opensource.org/licenses/MIT)
 [![Node.js](https://img.shields.io/badge/Node.js-v26+-059669.svg)](https://nodejs.org)
 [![Next.js](https://img.shields.io/badge/Next.js-16.4-black.svg)](https://nextjs.org)
 [![Zero Cost](https://img.shields.io/badge/Cost-%E2%82%B90%20Free%20Tier-emerald.svg)](#architecture)
@@ -108,4 +109,4 @@ See [BUSINESS_PLAYBOOK.md](./BUSINESS_PLAYBOOK.md) for the complete operational 
 ---
 
 ## 📄 License
-MIT License. Created by [Balaji Palani](https://github.com/layyzee).
+All rights reserved. Created by [Balaji Palani](https://github.com/layyzee).
