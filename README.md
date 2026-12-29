@@ -92,19 +92,9 @@ slotcraft_app/
 │   ├── db.js              # Native node:sqlite engine & seed data
 │   ├── sound.js           # Web Audio API synthesized hospital chime
 │   └── whatsapp.js        # Zero-cost WhatsApp direct URL generator
-├── BUSINESS_PLAYBOOK.md   # Setup costs, pricing math & local sales script
 ├── ROADMAP.md             # Project phase checklist and milestones
 └── start.sh               # One-click launcher script
 ```
-
----
-
-## 📈 Commercial & Scaling Strategy
-
-See [BUSINESS_PLAYBOOK.md](./BUSINESS_PLAYBOOK.md) for the complete operational breakdown:
-* **Operating Cost:** **₹0 – ₹58 / month** (Free tier Vercel + Turso SQLite + Native WhatsApp).
-* **Pricing Model:** **₹999 / month** (Starter) or **₹1,499 / month** (Pro with Lobby TV).
-* **Dombivli Market Potential:** 50 clinics across Dombivli & Kalyan = **₹7.2 Lakh / year ARR** at ~95% profit margin.
 
 ---
 
