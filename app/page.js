@@ -89,7 +89,7 @@ export default function Home() {
           </h1>
 
           <p className="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl font-normal">
-            During the peak 6:30 PM to 9:00 PM Dombivli commuter rush, your patients track their live queue token right from the Central Railway train or while grabbing tea outside. They walk in right when you're ready. Zero expensive hardware.
+            During the peak 6:30 PM to 9:00 PM Dombivli commuter rush, your patients track their live queue token right from the Central Railway train or while grabbing tea outside. They walk in right when you&apos;re ready. Zero expensive hardware.
           </p>
 
           <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
@@ -124,7 +124,7 @@ export default function Home() {
                 Experience how patients & front desk experience SlotCraft
               </h2>
               <p className="text-xs text-slate-500 mt-1">
-                Tap "Test Call Next Patient" below to hear the harmonic hospital chime and watch the tokens advance in real-time.
+                Tap &quot;Test Call Next Patient&quot; below to hear the harmonic hospital chime and watch the tokens advance in real-time.
               </p>
             </div>
 
@@ -148,7 +148,7 @@ export default function Home() {
             {/* 1. Commuter Phone Screen */}
             <div className="bg-slate-50 border border-slate-200 rounded-2xl p-4 space-y-2">
               <span className="text-[10px] font-bold uppercase tracking-wider text-teal-800 bg-teal-100/70 px-2 py-0.5 rounded">
-                1. Commuter's Phone Screen
+                1. Commuter&apos;s Phone Screen
               </span>
               <p className="text-xs font-bold text-slate-900">Your Token: #{demoToken + 2}</p>
               <div className="bg-white p-4 rounded-xl border border-slate-200 text-center shadow-2xs">
@@ -176,7 +176,7 @@ export default function Home() {
                   <span>Next: Token #{demoToken + 1}</span>
                   <span className="text-amber-800 font-bold">In Lobby</span>
                 </div>
-                <p className="text-[10px] text-slate-500 font-mono">Press 'N' or tap Call Next</p>
+                <p className="text-[10px] text-slate-500 font-mono">Press &apos;N&apos; or tap Call Next</p>
               </div>
             </div>
 
@@ -185,7 +185,7 @@ export default function Home() {
               <span className="text-[10px] font-bold uppercase tracking-wider text-teal-400 bg-teal-950 px-2 py-0.5 rounded border border-teal-800">
                 3. Waiting Room TV Display
               </span>
-              <p className="text-xs font-bold text-slate-300">Lobby Monitor (43"/55")</p>
+              <p className="text-xs font-bold text-slate-300">Lobby Monitor (43&quot;/55&quot;)</p>
               <div className="bg-slate-900 p-4 rounded-xl border border-slate-800 text-center shadow-2xs">
                 <p className="text-[10px] uppercase font-bold text-teal-400">Now Serving</p>
                 <p className="text-4xl font-black text-white my-1">#{demoToken}</p>
@@ -304,7 +304,7 @@ export default function Home() {
                     Waiting Room TV Board
                   </h3>
                   <p className="text-xs text-slate-400 mt-1 leading-relaxed">
-                    Full-screen 43"/55" lobby TV monitor with automated two-tone hospital chimes and voice announcements.
+                    Full-screen 43&quot;/55&quot; lobby TV monitor with automated two-tone hospital chimes and voice announcements.
                   </p>
                 </div>
               </div>
