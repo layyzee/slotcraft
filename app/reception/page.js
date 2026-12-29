@@ -65,7 +65,7 @@ export default function ReceptionDesk() {
   };
 
   useEffect(() => {
-    fetchQueue();
+    (async () => { await fetchQueue(); })();
     const interval = setInterval(fetchQueue, 3000);
     return () => clearInterval(interval);
   }, []);
@@ -255,7 +255,7 @@ export default function ReceptionDesk() {
                       <span className="font-bold text-slate-900">₹{nowServing.service_price}</span>
                     </>
                   ) : (
-                    <span>Tap "Call Next Patient" or press "N" on keyboard.</span>
+                    <span>Tap &quot;Call Next Patient&quot; or press &quot;N&quot; on keyboard.</span>
                   )}
                 </div>
 

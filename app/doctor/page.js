@@ -59,7 +59,7 @@ export default function DoctorPortal() {
   };
 
   useEffect(() => {
-    fetchQueue();
+    (async () => { await fetchQueue(); })();
     const interval = setInterval(fetchQueue, 4000);
     return () => clearInterval(interval);
   }, []);
@@ -232,7 +232,7 @@ export default function DoctorPortal() {
         <section className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
           <div className="bg-white border border-slate-200/90 rounded-2xl p-4 shadow-2xs">
             <div className="flex items-center justify-between">
-              <span className="text-[11px] font-bold text-slate-500 uppercase tracking-wider">Today's Revenue</span>
+              <span className="text-[11px] font-bold text-slate-500 uppercase tracking-wider">Today&apos;s Revenue</span>
               <DollarSign className="w-4 h-4 text-emerald-600" />
             </div>
             <p className="text-xl sm:text-2xl font-black text-slate-900 mt-2">

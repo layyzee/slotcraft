@@ -141,7 +141,7 @@ function TokenContent() {
           <div className="bg-emerald-700 text-white p-5 rounded-3xl shadow-lg text-center animate-in fade-in duration-200">
             <div className="flex items-center justify-center gap-2 text-sm font-black uppercase tracking-wider">
               <CheckCircle2 className="w-5 h-5 text-emerald-200" />
-              <span>It's Your Turn Now!</span>
+              <span>It&apos;s Your Turn Now!</span>
             </div>
             <p className="text-xs font-semibold mt-1 text-emerald-100">
               Please walk into {appointment?.room_number || 'Room 1'} ({appointment?.doctor_id === 'dr-ananya-sen' ? 'Dr. Ananya Sen' : 'Dr. Rohan Joshi'}).
@@ -279,7 +279,7 @@ function TokenContent() {
             <Bell className="w-4 h-4 text-teal-700" />
             <div>
               <p className="text-xs font-bold text-slate-900">Audio Chime When Called</p>
-              <p className="text-[11px] text-slate-500">Plays clinic bell when it's your turn</p>
+              <p className="text-[11px] text-slate-500">Plays clinic bell when it&apos;s your turn</p>
             </div>
           </div>
           <button

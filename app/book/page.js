@@ -308,7 +308,7 @@ export default function BookPage() {
                 />
               </div>
               <p className="text-[11px] text-slate-500 mt-1">
-                We'll ping you on WhatsApp when you are 1 patient away. Zero spam.
+                We&apos;ll ping you on WhatsApp when you are 1 patient away. Zero spam.
               </p>
             </div>
           </div>

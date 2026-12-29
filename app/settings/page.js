@@ -63,7 +63,7 @@ export default function ClinicSettings() {
   };
 
   useEffect(() => {
-    loadSettings();
+    (async () => { await loadSettings(); })();
   }, []);
 
   const handleSaveClinic = async (e) => {

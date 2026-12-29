@@ -87,7 +87,7 @@ export default function DisplayPage() {
   };
 
   useEffect(() => {
-    fetchQueue();
+    (async () => { await fetchQueue(); })();
     const interval = setInterval(fetchQueue, 3000);
     return () => clearInterval(interval);
   }, [soundEnabled, voiceEnabled]);
